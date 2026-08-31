@@ -1,6 +1,6 @@
 # Library System — Plan a System
 
-## Problem (in our own words)
+## Problem 
 
 The university library runs entirely on a paper notebook kept at the front desk. The notebook cannot distinguish between individual copies of the same title — five copies of one book are treated as one entry, so the librarian cannot tell which specific copy is on the shelf and which is out. There is no reliable way to answer basic questions: whether a book is available right now, who is waiting for an all-out title, which books everyone is fighting over, or who owes fines. The librarian relies on memory for enforcement rules (blocking borrowing when fines are owed, respecting due-date extensions), and the two assistants have no system-governed limits on what they can and cannot do. At semester end there is no data to answer the head of department's question about which books to buy more of.
 
